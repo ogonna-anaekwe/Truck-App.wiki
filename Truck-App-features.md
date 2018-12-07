@@ -1,8 +1,8 @@
 # Features (V1)
 For V1, we will have three pages one for:
-a. homepage,
-b. truck inventory page
-c. favourites page
+* homepage,
+* truck inventory page
+* favourites page
 
 The following features will be implemented for V1:
 1. Group of three truck cards on each row
@@ -15,5 +15,5 @@ The following features will be implemented for V1:
 
 # Features (V2)
 For V2 we will be scaling this up to enable more than 1 company upload trucks to the webpage. We will need the following pages in addition to what we have above
-a. homepage (this will now have a signup or a login button
-b. truck upload page (this page will enable different companies upload their trucks)
+* homepage (this will now have a signup or a login button)
+* truck upload page (this page will enable different companies upload their trucks)
