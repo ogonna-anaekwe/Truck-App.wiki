@@ -7,9 +7,9 @@ For V1, we will have three pages:
 The following features will be implemented for V1:
 1. Group of three truck cards on each row
 2. Each truck card will have a carousel/slide show showing any number of truck images
-3. Each truck card will have a drop down, which when clicked on will show some description of the truck
+3. Each truck card will have a drop down which when clicked on will show some description of the truck
 4. Each truck card will have some CTA icons like adding to favorite, calling/emailing the company that owns the truck, etc
-5. A favourites page showing a listing of all favourited trucks
+5. A favourites page showing a list of all favourited trucks
 6. Each truck on this page will have some CTAs like calling/emailing the company that owns the truck, deleting truck from favourites, taking us users back to the truck in the truck inventory page, etc
 7. Some database/API to store trucks info, description, picture, price, etc that can then be pulled in the populate the truck inventory page.
 
