@@ -1,5 +1,5 @@
 # Features (V1)
-For V1, we will have three pages one for:
+For V1, we will have three pages:
 * homepage,
 * truck inventory page
 * favourites page
